@@ -1,25 +1,40 @@
-# My Website (Portfolio)
+<div align="center">
 
-This is my personal website/portfolio where I introduce myself and showcase my projects.
+<img src="assets/icon-512.png" alt="My Website" width="112" />
 
-##  What you’ll find here
-- **About me** – a short introduction and my background
-- **Projects** – selected web/JS projects with links and short descriptions
-- **Skills** – technologies I’m currently learning and using
-- **Contact** – ways to reach me
+# My Website
 
-## Tech stack
-- HTML
-- CSS
-- JavaScript
+**A hand-written CV website in plain HTML, CSS and JavaScript.**
+It introduces me and lists my skills, projects and what I am learning.
 
-## 🌐Live
-If GitHub Pages is enabled, the website is available here:
-- https://tomaspolanek.dev
+[**Live on GitHub Pages**](https://tomas-polanek.github.io/MyWebsite/) · HTML · CSS · JavaScript
 
-##  Local setup
-Clone the repository and open `Index.html` in your browser:
+</div>
+
+My current portfolio lives at [tomaspolanek.dev](https://tomaspolanek.dev) and is built from [Tomas-Polanek/portfolio](https://github.com/Tomas-Polanek/portfolio).
+
+## What is on the page
+
+- **Hero:** who I am (Software Engineering student).
+- **About me:** a short introduction.
+- **Skills:** the technologies I use.
+- **Projects:** selected projects.
+- **Currently learning / education.**
+- A navigation that collapses into a toggle on small screens, and a web manifest.
+
+## Run it locally
+
+No build step. Clone the repository and open `index.html` in a browser:
 
 ```bash
 git clone https://github.com/Tomas-Polanek/MyWebsite.git
 cd MyWebsite
+```
+
+## Structure
+
+- `index.html` the page
+- `css/style.css` styles
+- `js/script.js` navigation behavior
+- `assets/` icons and favicon
+- `site.webmanifest` web manifest
